@@ -1,4 +1,4 @@
 console.log("order diya");
-setTimeout(() => {console.log("khaana aa gaya"); }, 2000);
+setTimeout(() => {console.log("khaana aa gaya"); }, 5000);
 console.log("Main apna kaam kar raha hoon");
 

@@ -1,0 +1,11 @@
+function khanaMangao() {
+settimeout(() => { resolve("khana aa gaya"); }, 2000;
+});
+}
+async function main() {
+console.log("order diya");
+const result = await khanaMangao();
+console.log(result);
+}
+main();
+
